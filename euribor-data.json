@@ -1,13 +1,7 @@
 {
-  "dataReferencia": "27. november 2026",
+  "dataReferencia": "30. november 2026",
   "fonte": "Päevane: euribor-rates.eu (EMMI, 24h viivitus). Kuukeskmised: EMMI ametlikud andmed.",
   "serie": [
-    {
-      "d": "28/09/2026",
-      "m3": 2.594,
-      "m6": 3.066,
-      "m12": 3.356
-    },
     {
       "d": "29/09/2026",
       "m3": 2.617,
@@ -271,6 +265,12 @@
       "m3": 2.791,
       "m6": 3.063,
       "m12": 3.341
+    },
+    {
+      "d": "30/11/2026",
+      "m3": 2.789,
+      "m6": 3.057,
+      "m12": 3.331
     }
   ],
   "historico": [
