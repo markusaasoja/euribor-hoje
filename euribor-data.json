@@ -1,13 +1,7 @@
 {
-  "dataReferencia": "24. detsember 2026",
+  "dataReferencia": "28. detsember 2026",
   "fonte": "Päevane: euribor-rates.eu (EMMI, 24h viivitus). Kuukeskmised: EMMI ametlikud andmed.",
   "serie": [
-    {
-      "d": "22/10/2026",
-      "m3": 2.677,
-      "m6": 3.019,
-      "m12": 3.262
-    },
     {
       "d": "23/10/2026",
       "m3": 2.666,
@@ -271,6 +265,12 @@
       "m3": 2.971,
       "m6": 3.17,
       "m12": 3.369
+    },
+    {
+      "d": "28/12/2026",
+      "m3": 2.972,
+      "m6": 3.181,
+      "m12": 3.38
     }
   ],
   "historico": [
